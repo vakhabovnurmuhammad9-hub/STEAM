@@ -1,0 +1,287 @@
+{
+  "nav": {
+    "store": "Mağaza",
+    "community": "Topluluk",
+    "about": "Hakkında",
+    "support": "Destek"
+  },
+  "auth": {
+    "title": "Giriş",
+    "accountNameLabel": "HESAP ADIYLA GİRİŞ YAPIN",
+    "passwordLabel": "ŞİFRE",
+    "rememberMe": "Beni hatırla",
+    "signIn": "Giriş yap",
+    "cantSignIn": "Yardım, hesabıma giriş yapamıyorum",
+    "orQr": "VEYA QR KOD",
+    "qrHint1": "QR kod ile giriş yapmak için",
+    "qrHint2": "Steam mobil uygulamasını kullanın",
+    "error": "Hesap adı veya şifre hatalı.",
+    "viewProfile": "Profilimi görüntüle",
+    "accountDetails": "Hesap bilgileri",
+    "storePreferences": "Mağaza tercihleri",
+    "logout": "Çıkış yap"
+  },
+  "header": {
+    "install": "Steam'i Yükle",
+    "login": "giriş yap",
+    "language": "Dil"
+  },
+  "search": {
+    "placeholder": "Mağazada ara"
+  },
+  "browseBar": {
+    "browse": "Keşfet",
+    "recommended": "Önerilenler",
+    "categories": "Kategoriler",
+    "waysToPlay": "Oynama Şekilleri",
+    "specials": "Özel Bölümler"
+  },
+  "hero": {
+    "versionBadge": "1.0 SÜRÜMÜ YAYINDA",
+    "liveBadge": "CANLI YAYIN",
+    "cta": "Mağaza sayfasına git"
+  },
+  "store": {
+    "popularRecommended": "Popüler ve Önerilen",
+    "featuredAndRecommended": "Öne Çıkanlar ve Önerilenler",
+    "newAndTrending": "Yeni ve Trend",
+    "specialOffers": "Özel Teklifler",
+    "topSellers": "Çok Satanlar",
+    "seeMore": "Daha fazla göster",
+    "reviews": "inceleme",
+    "off": "İNDİRİM",
+    "loginPrompt": "Popüler, yeni ve önerilen oyunların listesini görmek için oturum açın.",
+    "loginButton": "Oturum aç",
+    "curatedLabel": "Öne çıkan etiket",
+    "tabNewReleases": "Popüler Yeni Çıkanlar",
+    "tabTopSellers": "Çok Satanlar",
+    "tabUpcoming": "Popüler Yakında Çıkacaklar",
+    "tabSpecials": "İndirimler",
+    "tabFree": "Popüler Ücretsiz Oyunlar",
+    "releaseDateLabel": "Çıkış Tarihi:",
+    "categoriesTitle": "Kategoriler",
+    "underTen": "10 $ altı",
+    "underFive": "5 $ altı",
+    "more": "Daha fazla:",
+    "allReviews": "Tüm kullanıcı incelemeleri",
+    "free": "Ücretsiz"
+  },
+  "card": {
+    "addToLibrary": "Kitaplığa Ekle",
+    "inLibrary": "Kitaplıkta",
+    "viewGame": "Oyunu Görüntüle"
+  },
+  "reviewScore": {
+    "overwhelminglyPositive": "Çok Olumlu",
+    "veryPositive": "Çok Olumlu",
+    "positive": "Olumlu",
+    "mixed": "Karışık",
+    "mostlyPositive": "Genellikle Olumlu"
+  },
+  "detail": {
+    "recentReviews": "Son İncelemeler:",
+    "allReviews": "Tüm İncelemeler:",
+    "releaseDate": "Çıkış Tarihi:",
+    "developer": "Geliştirici:",
+    "publisher": "Yayıncı:",
+    "popularTags": "Bu ürün için popüler etiketler:",
+    "loginToWishlist": "Bu ürünü istek listenize eklemek, takip etmek veya ilgilenmiyorum olarak işaretlemek için giriş yapın",
+    "buyGame": "Satın Al",
+    "addToCart": "Sepete Ekle",
+    "inLibrary": "Oyun kitaplığınızda",
+    "aboutTitle": "Bu oyun hakkında",
+    "singleplayer": "Tek Oyunculu",
+    "multiplayer": "Oyuncuya Karşı Oyuncu",
+    "coop": "Kooperatif",
+    "steamAchievements": "Steam Başarımları",
+    "steamTradingCards": "Steam Takas Kartları",
+    "backToStore": "Mağazaya dön",
+    "screenshotsAndVideo": "Ekran Görüntüleri ve Video"
+  },
+  "library": {
+    "home": "Ana Sayfa",
+    "games": "OYUNLAR",
+    "favorites": "FAVORİLER",
+    "freshIndies": "YENİ BAĞIMSIZ OYUNLAR",
+    "sortBy": "Sırala",
+    "alphabetical": "Alfabetik",
+    "timePlayed": "OYNANAN SÜRE",
+    "lastTwoWeeks": "Son iki hafta:",
+    "total": "Toplam:",
+    "minutes": "dk",
+    "hours": "sa",
+    "notPlayed": "Henüz oynanmadı",
+    "searchLibrary": "Kitaplığı filtrele",
+    "removeFromLibrary": "Kitaplıktan Kaldır"
+  },
+  "genres": {
+    "racing": "Yarış",
+    "survival": "Hayatta Kalma",
+    "puzzle": "Bulmaca",
+    "roguelike": "Roguelike",
+    "action": "Aksiyon",
+    "simulation": "Simülasyon",
+    "adventure": "Macera",
+    "platformer": "Platform",
+    "strategy": "Strateji",
+    "indie": "Bağımsız",
+    "openWorld": "Açık Dünya"
+  },
+  "tags": {
+    "openWorld": "Açık Dünya",
+    "driving": "Sürüş",
+    "multiplayer": "Çok Oyunculu",
+    "singleplayer": "Tek Oyunculu",
+    "coop": "Kooperatif",
+    "survival": "Hayatta Kalma",
+    "atmospheric": "Atmosferik",
+    "difficult": "Zor",
+    "cardGame": "Kart Oyunu",
+    "deckbuilding": "Deste Kurma",
+    "cute": "Sevimli",
+    "monsterTaming": "Yaratık Evcilleştirme",
+    "crafting": "Üretim",
+    "survivalCraft": "Hayatta Kalma ve Üretim",
+    "sandbox": "Sandbox",
+    "storyRich": "Hikaye Ağırlıklı",
+    "wholesome": "Sıcak ve Samimi",
+    "difficultLevel": "Souls-like",
+    "twoD": "2D",
+    "stealth": "Gizlilik",
+    "puzzlePlatformer": "Bulmaca-Platform",
+    "trucks": "Kamyonlar",
+    "management": "Yönetim"
+  },
+  "community": {
+    "title": "Topluluk Etkinliği",
+    "subtitle": "Steam'deki tüm oyun ve yazılımlar için hayran yapımı ve resmi içerikler.",
+    "welcomeTitle": "Steam Topluluğuna Hoş Geldiniz",
+    "welcomeText": "Diğer merkezleri bulmak için Steam Topluluğu profilinize giriş yapın.",
+    "login": "Oturum Aç",
+    "register": "Kayıt Ol",
+    "firstTime": "Steam'de yeni misiniz?",
+    "learnMore": "Daha fazla bilgi",
+    "popularHubs": "POPÜLER MERKEZLER",
+    "findHubs": "MERKEZ BUL",
+    "findHubsPlaceholder": "Ürünlerde ara",
+    "findPeople": "İNSAN BUL",
+    "findPeoplePlaceholder": "Arkadaş bul",
+    "newGuides": "Yeni rehberler: bu hafta {{count}}",
+    "tabAll": "Tümü",
+    "tabScreenshots": "Ekran Görüntüleri",
+    "tabArtwork": "Görseller",
+    "tabBroadcasts": "Yayınlar",
+    "tabVideos": "Videolar",
+    "tabWorkshop": "Atölye",
+    "tabNews": "Haberler",
+    "tabGuides": "Rehberler",
+    "tabReviews": "İncelemeler",
+    "sortPopular": "EN POPÜLER",
+    "sortRecent": "EN YENİ",
+    "byLabel": "yazan",
+    "orLabel": "veya"
+  },
+  "about": {
+    "tagline": "Steam, oyuncular ve geliştiriciler için nihai platformdur.",
+    "online": "ÇEVRİMİÇİ",
+    "inGame": "OYUN İÇİNDE",
+    "download": "STEAM'İ İNDİR",
+    "alsoAvailable": "İstemci ayrıca şunlarda da mevcuttur:",
+    "goToStore": "Mağaza sayfasına git"
+  },
+  "support": {
+    "title": "Steam Destek",
+    "subtitle": "Size nasıl yardımcı olabiliriz?",
+    "loginPrompt": "Satın alımlarınızı ve hesap durumunuzu görüntülemek ve kişisel yardım almak için Steam hesabınıza giriş yapın.",
+    "loginButton": "Steam'de Oturum Aç",
+    "cantLogin": "Yardım edin, hesabıma giriş yapamıyorum",
+    "popularProducts": "POPÜLER ÜRÜNLER",
+    "summerSale": "Steam Yaz İndirimi ve Ödülleri"
+  },
+  "footer": {
+    "steamTitle": "STEAM",
+    "valveTitle": "VALVE",
+    "legalTitle": "YASAL BİLGİLER",
+    "moreTitle": "DİĞER BİLGİLER",
+    "aboutSteam": "Steam Hakkında",
+    "subscriberAgreement": "Steam Abone Sözleşmesi",
+    "steamworks": "Steamworks",
+    "distribution": "Steam ile Dağıtım",
+    "giftCards": "Hediye Kartları",
+    "jobs": "Kariyer",
+    "hardware": "Donanım",
+    "recycling": "Geri Dönüşüm",
+    "privacy": "Gizlilik",
+    "accessibility": "Erişilebilirlik",
+    "legalPolicies": "Yasal ve Politikalar",
+    "cookies": "Çerezler",
+    "refunds": "İade İşlemleri",
+    "installSteam": "Steam Kur",
+    "installMobile": "Mobil Uygulamaları Kur",
+    "support": "Destek",
+    "myAccount": "Hesabım",
+    "rights": "© 2026 Steam Clone. Tüm ticari markalar sahiplerine aittir. Bu eğitim amaçlı bir fan projesidir, Valve Corporation ile ilişkisi yoktur."
+  },
+  "games": {
+    "forza": {
+      "title": "Forza Horizon 6",
+      "tagline": "Japonya'nın muhteşem manzaralarını keşfedin",
+      "description": "550'den fazla gerçek arabadan birinin direksiyonunda Japonya'nın nefes kesen manzaralarını keşfedin ve şimdiye kadarki en büyük açık dünya yarış macerasında gerçek bir festival efsanesi olun."
+    },
+    "palworld": {
+      "title": "Palworld",
+      "tagline": "1.0 sürümü yayında",
+      "description": "Bu çok oyunculu, açık dünya hayatta kalma ve üretim oyununda Pal adı verilen gizemli yaratıklarla birlikte savaşın, çiftçilik yapın ve inşa edin."
+    },
+    "eurotruck": {
+      "title": "Euro Truck Simulator 2",
+      "tagline": "Avrupa yollarının kralı olun",
+      "description": "Önemli yükleri uzun mesafelere teslim eden bir kamyon şoförü olarak Avrupa yollarının kralı olun! Onlarca Birleşik Krallık, Belçika, Almanya, İtalya, Hollanda, Polonya şehri ve daha fazlası sizi bekliyor."
+    },
+    "sekiro": {
+      "title": "Sekiro: Shadows Die Twice",
+      "tagline": "İntikam yolunuzu kendiniz çizin",
+      "description": "Bloodborne ve Dark Souls serisinin yaratıcısı FromSoftware'in ödüllü macerasında kendi zekice intikam yolunuzu çizin."
+    },
+    "slayspire": {
+      "title": "Slay the Spire",
+      "tagline": "Deste kurma temelli bir roguelike",
+      "description": "En iyi tek oyunculu deste kurma oyununu yapmak için kart oyunlarını ve roguelike'ları birleştirdik. Benzersiz bir deste kurun, egzotik kalıntılar keşfedin ve Kule'nin zirvesine giden yoldaki her düşmanı yok edin."
+    },
+    "babaisyou": {
+      "title": "Baba Is You",
+      "tagline": "Kurallar sizsiniz",
+      "description": "Baba Is You, uymanız gereken kuralların oyun dünyasında fiziksel nesneler olarak bulunduğu bir bulmaca oyunudur. Doğru blokları itmenin bir yolunu bulabildiğiniz sürece kuralları değiştirebilir, hatta her bölümün hedefini yeniden tanımlayabilirsiniz."
+    },
+    "rainworld": {
+      "title": "Rain World",
+      "tagline": "Tehlikeli, atmosferik bir ekosistem",
+      "description": "Rain World, ailesini tehlikelerle dolu, karanlık ve çürüyen bir ekosistem içinde arayan küçük bir yaratığın gözünden dünyayı anlatan tehlikeli, atmosferik bir hayatta kalma oyunudur."
+    },
+    "thelongdark": {
+      "title": "The Long Dark",
+      "tagline": "Sakin ve özenli bir hayatta kalma deneyimi",
+      "description": "Jeomanyetik bir felaketin ardından donmuş bir vahşi doğa dünyasını keşfederken yalnız oyunculara kendi başlarına düşünmeyi öğreten, düşünceli bir keşif-hayatta kalma deneyimi."
+    },
+    "firewatch": {
+      "title": "Firewatch",
+      "tagline": "Wyoming vahşi doğasında bir gizem",
+      "description": "1989 yazında Henry adlı bir adam, Wyoming vahşi doğasında yangın gözcüsü olarak işe başlar. Bir dağın tepesinde, dünyayla tek bağlantısı Delilah adlı bir iş arkadaşıdır."
+    },
+    "kingdomtwocrowns": {
+      "title": "Kingdom Two Crowns",
+      "tagline": "Krallığınızı inşa edin, savunun ve genişletin",
+      "description": "Bu yandan kaydırmalı mikro strateji deneyiminde krallığınızı inşa edin ve savunun. Sadık tebaalar toplayın, savunmalarınızı kurun ve bu güzel ama acımasız krallık kurma oyununda topraklarınızı genişletin."
+    },
+    "gris": {
+      "title": "GRIS",
+      "tagline": "Kederli bir dünyada umutlu genç bir kız",
+      "description": "GRIS, hayatındaki acı verici bir deneyimle başa çıkan, kendi dünyasında kaybolmuş umutlu genç bir kızdır. Kederle dolu yolculuğu, çarpıcı elle çizilmiş bir sanat tarzıyla anlatılır."
+    },
+    "robotinstructus": {
+      "title": "Robo Instructus",
+      "tagline": "Bulmacaları çözmek için robotunuzu programlayın",
+      "description": "Basit kod bloklarını kullanarak küçük bir robotu engeller arasında programlamayla ilgili, yol boyunca terk edilmiş bir uzay istasyonunun gizemini ortaya çıkaran bir bulmaca oyunu."
+    }
+  }
+}

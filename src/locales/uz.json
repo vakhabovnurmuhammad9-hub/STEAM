@@ -1,0 +1,287 @@
+{
+  "nav": {
+    "store": "Do'kon",
+    "community": "Hamjamiyat",
+    "about": "Ma'lumot",
+    "support": "Yordam"
+  },
+  "auth": {
+    "title": "Kirish",
+    "accountNameLabel": "AKKAUNT NOMI BILAN KIRING",
+    "passwordLabel": "PAROL",
+    "rememberMe": "Meni eslab qol",
+    "signIn": "Kirish",
+    "cantSignIn": "Yordam, akkauntimga kira olmayapman",
+    "orQr": "YOKI QR-KOD",
+    "qrHint1": "Steam mobil ilovasidan foydalaning",
+    "qrHint2": "QR-kod orqali kirish uchun",
+    "error": "Akkaunt nomi yoki parol noto'g'ri.",
+    "viewProfile": "Profilimni ko'rish",
+    "accountDetails": "Akkaunt ma'lumotlari",
+    "storePreferences": "Do'kon sozlamalari",
+    "logout": "Akkauntdan chiqish"
+  },
+  "header": {
+    "install": "Steam-ni o'rnatish",
+    "login": "kirish",
+    "language": "Til"
+  },
+  "search": {
+    "placeholder": "Do'kondan qidirish"
+  },
+  "browseBar": {
+    "browse": "Ko'rib chiqish",
+    "recommended": "Tavsiyalar",
+    "categories": "Kategoriyalar",
+    "waysToPlay": "O'ynash usullari",
+    "specials": "Maxsus bo'limlar"
+  },
+  "hero": {
+    "versionBadge": "1.0 VERSIYA CHIQDI",
+    "liveBadge": "JONLI EFIR",
+    "cta": "Do'kon sahifasiga o'tish"
+  },
+  "store": {
+    "popularRecommended": "Mashhur va tavsiya etilgan",
+    "featuredAndRecommended": "Tanlangan va tavsiya etilgan",
+    "newAndTrending": "Yangi va mashhur",
+    "specialOffers": "Maxsus takliflar",
+    "topSellers": "Eng ko'p sotilganlar",
+    "seeMore": "Ko'proq ko'rish",
+    "reviews": "sharh",
+    "off": "CHEGIRMA",
+    "loginPrompt": "Mashhur, yangi va tavsiya etilgan o'yinlar ro'yxatini ko'rish uchun tizimga kiring.",
+    "loginButton": "Tizimga kirish",
+    "curatedLabel": "Tanlangan teg",
+    "tabNewReleases": "Mashhur yangiliklar",
+    "tabTopSellers": "Eng ko'p sotilganlar",
+    "tabUpcoming": "Mashhur kutilayotgan o'yinlar",
+    "tabSpecials": "Chegirmalar",
+    "tabFree": "Mashhur bepul o'yinlar",
+    "releaseDateLabel": "Chiqarilgan sana:",
+    "categoriesTitle": "Kategoriyalar",
+    "underTen": "$10 gacha",
+    "underFive": "$5 gacha",
+    "more": "Ko'proq:",
+    "allReviews": "Barcha foydalanuvchi sharhlari",
+    "free": "Bepul"
+  },
+  "card": {
+    "addToLibrary": "Kutubxonaga qo'shish",
+    "inLibrary": "Kutubxonada",
+    "viewGame": "O'yinni ochish"
+  },
+  "reviewScore": {
+    "overwhelminglyPositive": "Juda ijobiy",
+    "veryPositive": "Juda ijobiy",
+    "positive": "Ijobiy",
+    "mixed": "Aralash",
+    "mostlyPositive": "Ko'pincha ijobiy"
+  },
+  "detail": {
+    "recentReviews": "So'nggi sharhlar:",
+    "allReviews": "Barcha sharhlar:",
+    "releaseDate": "Chiqarilgan sana:",
+    "developer": "Ishlab chiquvchi:",
+    "publisher": "Noshir:",
+    "popularTags": "Ushbu mahsulot uchun mashhur teglar:",
+    "loginToWishlist": "Ushbu mahsulotni istaklar ro'yxatiga qo'shish, kuzatish yoki qiziq emas deb belgilash uchun tizimga kiring",
+    "buyGame": "Sotib olish",
+    "addToCart": "Savatga qo'shish",
+    "inLibrary": "O'yin kutubxonangizda",
+    "aboutTitle": "Ushbu o'yin haqida",
+    "singleplayer": "Yakka o'yinchi",
+    "multiplayer": "O'yinchiga qarshi o'yinchi",
+    "coop": "Kooperativ",
+    "steamAchievements": "Steam yutuqlari",
+    "steamTradingCards": "Steam kolleksiya kartalari",
+    "backToStore": "Do'konga qaytish",
+    "screenshotsAndVideo": "Skrinshotlar va video"
+  },
+  "library": {
+    "home": "Bosh sahifa",
+    "games": "O'YINLAR",
+    "favorites": "SEVIMLILAR",
+    "freshIndies": "YANGI INDI O'YINLAR",
+    "sortBy": "Saralash",
+    "alphabetical": "Alifbo bo'yicha",
+    "timePlayed": "O'YNALGAN VAQT",
+    "lastTwoWeeks": "So'nggi ikki hafta:",
+    "total": "Jami:",
+    "minutes": "daqiqa",
+    "hours": "soat",
+    "notPlayed": "Hali o'ynalmagan",
+    "searchLibrary": "Kutubxonani filtrlash",
+    "removeFromLibrary": "Kutubxonadan o'chirish"
+  },
+  "genres": {
+    "racing": "Poyga",
+    "survival": "Omon qolish",
+    "puzzle": "Bosh qotirish",
+    "roguelike": "Roguelike",
+    "action": "Jangari",
+    "simulation": "Simulyator",
+    "adventure": "Sarguzasht",
+    "platformer": "Platformer",
+    "strategy": "Strategiya",
+    "indie": "Indie",
+    "openWorld": "Ochiq dunyo"
+  },
+  "tags": {
+    "openWorld": "Ochiq dunyo",
+    "driving": "Haydash",
+    "multiplayer": "Ko'p o'yinchili",
+    "singleplayer": "Yakka o'yinchili",
+    "coop": "Kooperativ",
+    "survival": "Omon qolish",
+    "atmospheric": "Atmosferali",
+    "difficult": "Qiyin",
+    "cardGame": "Karta o'yini",
+    "deckbuilding": "Koloda tuzish",
+    "cute": "Yoqimli",
+    "monsterTaming": "Jonzotlarni qo'lga o'rgatish",
+    "crafting": "Craft",
+    "survivalCraft": "Omon qolish va craft",
+    "sandbox": "Sandbox",
+    "storyRich": "Boy syujetli",
+    "wholesome": "Yoqimli va iliq",
+    "difficultLevel": "Souls-like",
+    "twoD": "2D",
+    "stealth": "Stelth",
+    "puzzlePlatformer": "Bosh qotiruvchi platformer",
+    "trucks": "Yuk mashinalari",
+    "management": "Boshqaruv"
+  },
+  "community": {
+    "title": "Hamjamiyat faolligi",
+    "subtitle": "Steamdagi barcha o'yin va dasturlar uchun muxlislar va rasmiy kontent.",
+    "welcomeTitle": "Steam hamjamiyatiga xush kelibsiz",
+    "welcomeText": "Boshqa markazlarni topish uchun Steam hamjamiyati profilingizga kiring.",
+    "login": "Kirish",
+    "register": "Ro'yxatdan o'tish",
+    "firstTime": "Steamda birinchi marta?",
+    "learnMore": "Batafsil",
+    "popularHubs": "MASHHUR MARKAZLAR",
+    "findHubs": "MARKAZLARNI TOPISH",
+    "findHubsPlaceholder": "Mahsulotlarni qidirish",
+    "findPeople": "ODAMLARNI TOPISH",
+    "findPeoplePlaceholder": "Do'stlarni topish",
+    "newGuides": "Yangi qo'llanmalar: shu hafta {{count}} ta",
+    "tabAll": "Barchasi",
+    "tabScreenshots": "Skrinshotlar",
+    "tabArtwork": "Rasmlar",
+    "tabBroadcasts": "Translatsiyalar",
+    "tabVideos": "Videolar",
+    "tabWorkshop": "Ustaxona",
+    "tabNews": "Yangiliklar",
+    "tabGuides": "Qo'llanmalar",
+    "tabReviews": "Sharhlar",
+    "sortPopular": "ENG MASHHURLARI",
+    "sortRecent": "SO'NGGILARI",
+    "byLabel": "muallif",
+    "orLabel": "yoki"
+  },
+  "about": {
+    "tagline": "Steam — o'yinchilar va ishlab chiquvchilar uchun eng zo'r platforma.",
+    "online": "ONLAYNDA",
+    "inGame": "O'YINDA",
+    "download": "STEAM'NI YUKLASH",
+    "alsoAvailable": "Mijoz shuningdek quyidagilarda ham mavjud:",
+    "goToStore": "Do'kon sahifasiga o'tish"
+  },
+  "support": {
+    "title": "Steam yordam xizmati",
+    "subtitle": "Sizga nima bilan yordam kerak?",
+    "loginPrompt": "Xaridlaringiz va hisob holatini ko'rish, shuningdek shaxsiy yordam olish uchun Steam hisobingizga kiring.",
+    "loginButton": "Steam'ga kirish",
+    "cantLogin": "Yordam bering, men hisobimga kira olmayapman",
+    "popularProducts": "MASHHUR MAHSULOTLAR",
+    "summerSale": "Steam yozgi chegirmalari va mukofotlar"
+  },
+  "footer": {
+    "steamTitle": "STEAM",
+    "valveTitle": "VALVE",
+    "legalTitle": "HUQUQIY MA'LUMOT",
+    "moreTitle": "QO'SHIMCHA MA'LUMOT",
+    "aboutSteam": "Steam haqida",
+    "subscriberAgreement": "Steam obunachi shartnomasi",
+    "steamworks": "Steamworks",
+    "distribution": "Steam orqali tarqatish",
+    "giftCards": "Sovg'a kartalari",
+    "jobs": "Vakansiyalar",
+    "hardware": "Uskunalar",
+    "recycling": "Qayta ishlash",
+    "privacy": "Maxfiylik",
+    "accessibility": "Qulaylik",
+    "legalPolicies": "Qoidalar va siyosat",
+    "cookies": "Cookie fayllari",
+    "refunds": "Pulni qaytarish",
+    "installSteam": "Steam o'rnatish",
+    "installMobile": "Mobil ilovalarni o'rnatish",
+    "support": "Yordam",
+    "myAccount": "Mening hisobim",
+    "rights": "© 2026 Steam Clone. Barcha tovar belgilari o'z egalariga tegishli. Bu o'quv maqsadidagi fan-loyiha, Valve Corporation bilan bog'liq emas."
+  },
+  "games": {
+    "forza": {
+      "title": "Forza Horizon 6",
+      "tagline": "Yaponiyaning ajoyib manzaralarini kashf eting",
+      "description": "550 dan ortiq haqiqiy mashinalardan birini haydab, Yaponiyaning hayratlanarli manzaralarini kashf eting va eng katta ochiq dunyo poyga sarguzashtida Horizon festivalining haqiqiy afsonasiga aylaning."
+    },
+    "palworld": {
+      "title": "Palworld",
+      "tagline": "1.0 versiyasi chiqdi",
+      "description": "Ushbu ko'p o'yinchili, ochiq dunyo omon qolish va craft o'yinida sirli mavjudotlar - Pallar bilan birga jang qiling, dehqonchilik qiling va qurilish qiling."
+    },
+    "eurotruck": {
+      "title": "Euro Truck Simulator 2",
+      "tagline": "Yevropa yo'llarining qiroli bo'ling",
+      "description": "Muhim yuklarni katta masofalarga yetkazib beruvchi haydovchi sifatida Yevropa yo'llarining qiroliga aylaning! Sizni Buyuk Britaniya, Belgiya, Germaniya, Italiya, Niderlandiya, Polsha va boshqa mamlakatlarning o'nlab shaharlari kutmoqda."
+    },
+    "sekiro": {
+      "title": "Sekiro: Shadows Die Twice",
+      "tagline": "O'ch olish yo'lingizni chizing",
+      "description": "Bloodborne va Dark Souls seriyasi yaratuvchilari FromSoftware studiyasining mukofotlangan sarguzashtida o'zingizning ayyor o'ch olish yo'lingizni chizing."
+    },
+    "slayspire": {
+      "title": "Slay the Spire",
+      "tagline": "Koloda tuzuvchi roguelike",
+      "description": "Biz eng yaxshi yakka o'yinchili koloda tuzish o'yinini yaratish uchun karta o'yinlari va roguelike janrini birlashtirdik. Noyob koloda tuzing, ekzotik relikviyalarni toping va Minora cho'qqisiga yo'lda barcha dushmanlarni yo'q qiling."
+    },
+    "babaisyou": {
+      "title": "Baba Is You",
+      "tagline": "Qoidalar - bu sizsiz",
+      "description": "Baba Is You - bu qoidalar o'yin dunyosidagi jismoniy narsalar sifatida namoyon bo'ladigan bosh qotirish o'yini. To'g'ri bloklarni siljitish yo'lini topa olsangiz, qoidalarni o'zgartirishingiz, hatto har bir daraja maqsadini qayta belgilashingiz mumkin."
+    },
+    "rainworld": {
+      "title": "Rain World",
+      "tagline": "Xavfli, atmosferali ekotizim",
+      "description": "Rain World - o'z oilasini xavf-xatarlarga to'la, quyulib borayotgan qorong'u ekotizim orasida qidirayotgan kichik jonzot ko'zi bilan dunyoni ko'rsatuvchi xavfli, atmosferali omon qolish o'yini."
+    },
+    "thelongdark": {
+      "title": "The Long Dark",
+      "tagline": "Sokin va o'ylangan omon qolish tajribasi",
+      "description": "Geomagnit falokatdan keyingi muzlagan vahshiy dunyoni kashf etayotganda, yakka o'yinchilarni mustaqil fikrlashga undaydigan o'ylangan, tadqiqot-omon qolish tajribasi."
+    },
+    "firewatch": {
+      "title": "Firewatch",
+      "tagline": "Vayoming cho'llaridagi sirli voqea",
+      "description": "1989 yil yozida Genri ismli erkak Vayoming cho'llarida yong'in kuzatuvchisi bo'lib ishga joylashadi. Tog' cho'qqisida uning dunyo bilan yagona aloqasi Delilah ismli hamkasbi."
+    },
+    "kingdomtwocrowns": {
+      "title": "Kingdom Two Crowns",
+      "tagline": "Qirolligingizni quring, himoya qiling va kengaytiring",
+      "description": "Ushbu yon tomonga aylanuvchi mikro-strategiya o'yinida qirolligingizni quring va himoya qiling. Sodiq fuqarolarni to'plang, mudofaangizni quring va bu chiroyli, ammo shafqatsiz qirollik qurish o'yinida hududlaringizni kengaytiring."
+    },
+    "gris": {
+      "title": "GRIS",
+      "tagline": "G'am-g'ussa dunyosidagi umidli qiz",
+      "description": "GRIS - hayotidagi og'riqli tajriba bilan kurashayotgan, o'z dunyosida adashib qolgan umidli yosh qiz. Uning g'am orqali yo'li ajoyib qo'lda chizilgan uslubda tasvirlangan."
+    },
+    "robotinstructus": {
+      "title": "Robo Instructus",
+      "tagline": "Bosh qotirishlarni yechish uchun robotni dasturlang",
+      "description": "Oddiy kod bloklari yordamida kichik robotni to'siqlar atrofida dasturlash haqidagi bosh qotirish o'yini, yo'l davomida tashlab ketilgan kosmik stansiyaning sirini ochib beradi."
+    }
+  }
+}

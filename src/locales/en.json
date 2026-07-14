@@ -1,0 +1,287 @@
+{
+  "nav": {
+    "store": "Store",
+    "community": "Community",
+    "about": "About",
+    "support": "Support"
+  },
+  "header": {
+    "install": "Install Steam",
+    "login": "login",
+    "language": "Language"
+  },
+  "auth": {
+    "title": "Login",
+    "accountNameLabel": "SIGN IN WITH ACCOUNT NAME",
+    "passwordLabel": "PASSWORD",
+    "rememberMe": "Remember me",
+    "signIn": "Sign in",
+    "cantSignIn": "Help, I can't sign in",
+    "orQr": "OR QR CODE",
+    "qrHint1": "Use the Steam mobile app",
+    "qrHint2": "to sign in with a QR code",
+    "error": "Incorrect account name or password.",
+    "viewProfile": "View my profile",
+    "accountDetails": "Account details",
+    "storePreferences": "Store preferences",
+    "logout": "Log out"
+  },
+  "search": {
+    "placeholder": "Search the store"
+  },
+  "browseBar": {
+    "browse": "Discover",
+    "recommended": "Recommended",
+    "categories": "Categories",
+    "waysToPlay": "Ways to Play",
+    "specials": "Specials"
+  },
+  "hero": {
+    "versionBadge": "VERSION 1.0 OUT NOW",
+    "liveBadge": "LIVE",
+    "cta": "Visit the store page"
+  },
+  "store": {
+    "popularRecommended": "Popular & Recommended",
+    "featuredAndRecommended": "Featured & Recommended",
+    "newAndTrending": "New & Trending",
+    "specialOffers": "Special Offers",
+    "topSellers": "Top Sellers",
+    "seeMore": "See more",
+    "reviews": "reviews",
+    "off": "OFF",
+    "loginPrompt": "Sign in to see a list of your friends' popular, new, and recommended games.",
+    "loginButton": "Sign in",
+    "curatedLabel": "Featured tag",
+    "tabNewReleases": "Popular New Releases",
+    "tabTopSellers": "Top Sellers",
+    "tabUpcoming": "Popular Upcoming",
+    "tabSpecials": "Specials",
+    "tabFree": "Popular Free Games",
+    "releaseDateLabel": "Release Date:",
+    "categoriesTitle": "Categories",
+    "underTen": "Under $10",
+    "underFive": "Under $5",
+    "more": "More:",
+    "allReviews": "All user reviews",
+    "free": "Free"
+  },
+  "card": {
+    "addToLibrary": "Add to Library",
+    "inLibrary": "In Library",
+    "viewGame": "View Game"
+  },
+  "reviewScore": {
+    "overwhelminglyPositive": "Overwhelmingly Positive",
+    "veryPositive": "Very Positive",
+    "positive": "Positive",
+    "mixed": "Mixed",
+    "mostlyPositive": "Mostly Positive"
+  },
+  "detail": {
+    "recentReviews": "Recent Reviews:",
+    "allReviews": "All Reviews:",
+    "releaseDate": "Release Date:",
+    "developer": "Developer:",
+    "publisher": "Publisher:",
+    "popularTags": "Popular tags for this product:",
+    "loginToWishlist": "Sign in to add this item to your wishlist, follow it, or mark it as not interested",
+    "buyGame": "Buy",
+    "addToCart": "Add to Cart",
+    "inLibrary": "In your library",
+    "aboutTitle": "About this game",
+    "singleplayer": "Single-player",
+    "multiplayer": "PvP",
+    "coop": "Co-op",
+    "steamAchievements": "Steam Achievements",
+    "steamTradingCards": "Steam Trading Cards",
+    "backToStore": "Back to store",
+    "screenshotsAndVideo": "Screenshots & Video"
+  },
+  "library": {
+    "home": "Home",
+    "games": "GAMES",
+    "favorites": "FAVORITES",
+    "freshIndies": "FRESH INDIES READY TO ROLL",
+    "sortBy": "Sort by",
+    "alphabetical": "Alphabetical",
+    "timePlayed": "TIME PLAYED",
+    "lastTwoWeeks": "Last two weeks:",
+    "total": "Total:",
+    "minutes": "min",
+    "hours": "hrs",
+    "notPlayed": "Not played yet",
+    "searchLibrary": "Filter your library",
+    "removeFromLibrary": "Remove from Library"
+  },
+  "genres": {
+    "racing": "Racing",
+    "survival": "Survival",
+    "puzzle": "Puzzle",
+    "roguelike": "Roguelike",
+    "action": "Action",
+    "simulation": "Simulation",
+    "adventure": "Adventure",
+    "platformer": "Platformer",
+    "strategy": "Strategy",
+    "indie": "Indie",
+    "openWorld": "Open World"
+  },
+  "tags": {
+    "openWorld": "Open World",
+    "driving": "Driving",
+    "multiplayer": "Multiplayer",
+    "singleplayer": "Singleplayer",
+    "coop": "Co-op",
+    "survival": "Survival",
+    "atmospheric": "Atmospheric",
+    "difficult": "Difficult",
+    "cardGame": "Card Game",
+    "deckbuilding": "Deckbuilding",
+    "cute": "Cute",
+    "monsterTaming": "Monster Collector",
+    "crafting": "Crafting",
+    "survivalCraft": "Survival Crafting",
+    "sandbox": "Sandbox",
+    "storyRich": "Story Rich",
+    "wholesome": "Wholesome",
+    "difficultLevel": "Souls-like",
+    "twoD": "2D",
+    "stealth": "Stealth",
+    "puzzlePlatformer": "Puzzle-Platformer",
+    "trucks": "Trucks",
+    "management": "Management"
+  },
+  "community": {
+    "title": "Community Activity",
+    "subtitle": "Fan and official content for all games and software on Steam.",
+    "welcomeTitle": "Welcome to the Steam Community",
+    "welcomeText": "Log in to your Steam Community profile to find more hubs.",
+    "login": "Sign In",
+    "register": "Register",
+    "firstTime": "New to Steam?",
+    "learnMore": "Learn more",
+    "popularHubs": "POPULAR HUBS",
+    "findHubs": "FIND HUBS",
+    "findHubsPlaceholder": "Search for products",
+    "findPeople": "FIND PEOPLE",
+    "findPeoplePlaceholder": "Find friends",
+    "newGuides": "New guides: {{count}} this week",
+    "tabAll": "All",
+    "tabScreenshots": "Screenshots",
+    "tabArtwork": "Artwork",
+    "tabBroadcasts": "Broadcasts",
+    "tabVideos": "Videos",
+    "tabWorkshop": "Workshop",
+    "tabNews": "News",
+    "tabGuides": "Guides",
+    "tabReviews": "Reviews",
+    "sortPopular": "MOST POPULAR",
+    "sortRecent": "MOST RECENT",
+    "byLabel": "by",
+    "orLabel": "or"
+  },
+  "about": {
+    "tagline": "Steam is the ultimate destination for playing, discussing, and creating games.",
+    "online": "ONLINE",
+    "inGame": "IN-GAME",
+    "download": "INSTALL STEAM",
+    "alsoAvailable": "Client also available on:",
+    "goToStore": "Go to the store page"
+  },
+  "support": {
+    "title": "Steam Support",
+    "subtitle": "What do you need help with?",
+    "loginPrompt": "Sign in to your Steam account to view your purchases and account status, and get personalized help.",
+    "loginButton": "Sign in to Steam",
+    "cantLogin": "Help, I can't sign in to my account",
+    "popularProducts": "POPULAR PRODUCTS",
+    "summerSale": "Steam Summer Sale & Rewards"
+  },
+  "footer": {
+    "steamTitle": "STEAM",
+    "valveTitle": "VALVE",
+    "legalTitle": "LEGAL",
+    "moreTitle": "MORE",
+    "aboutSteam": "About Steam",
+    "subscriberAgreement": "Steam Subscriber Agreement",
+    "steamworks": "Steamworks",
+    "distribution": "Distribution",
+    "giftCards": "Gift Cards",
+    "jobs": "Jobs",
+    "hardware": "Hardware",
+    "recycling": "Recycling",
+    "privacy": "Privacy",
+    "accessibility": "Accessibility",
+    "legalPolicies": "Legal & Policies",
+    "cookies": "Cookies",
+    "refunds": "Refunds",
+    "installSteam": "Install Steam",
+    "installMobile": "Install Mobile Apps",
+    "support": "Support",
+    "myAccount": "My Account",
+    "rights": "© 2026 Steam Clone. All trademarks belong to their respective owners. This is a fan-made educational demo, not affiliated with Valve Corporation."
+  },
+  "games": {
+    "forza": {
+      "title": "Forza Horizon 6",
+      "tagline": "Explore Japan's stunning landscapes",
+      "description": "Explore the breathtaking landscapes of Japan behind the wheel of over 550 real-world cars, and become a true festival legend in the biggest open-world racing adventure yet."
+    },
+    "palworld": {
+      "title": "Palworld",
+      "tagline": "Version 1.0 out now",
+      "description": "Fight, farm, build and work alongside mysterious creatures called Pals in this multiplayer, open-world survival and crafting game."
+    },
+    "eurotruck": {
+      "title": "Euro Truck Simulator 2",
+      "tagline": "Become a king of European roads",
+      "description": "Travel across Europe as king of the road, a trucker who delivers important cargo across impressive distances. Handle dozens of European cities in a massive, open landscape."
+    },
+    "sekiro": {
+      "title": "Sekiro: Shadows Die Twice",
+      "tagline": "Carve your own clever path to vengeance",
+      "description": "Carve your own clever path to vengeance in the award-winning adventure from developer FromSoftware, creators of Bloodborne and the Dark Souls series."
+    },
+    "slayspire": {
+      "title": "Slay the Spire",
+      "tagline": "A deckbuilding roguelike",
+      "description": "We fused card games and roguelikes together to make the best single-player deckbuilder we could. Craft a unique deck, discover exotic relics and eliminate every enemy that stands between you and the top of the Spire."
+    },
+    "babaisyou": {
+      "title": "Baba Is You",
+      "tagline": "You are the rules",
+      "description": "Baba Is You is a puzzle game where the rules you have to follow are present as physical objects in the game world. You can change the rules, and even redefine the goal of each level, as long as you can find a way to push the correct blocks around."
+    },
+    "rainworld": {
+      "title": "Rain World",
+      "tagline": "A dangerous, atmospheric ecosystem",
+      "description": "Rain World is a dangerous, atmospheric survival game about the world through the eyes of a small, slugcat-like creature searching for its family amidst a dark, decaying ecosystem full of hazards."
+    },
+    "thelongdark": {
+      "title": "The Long Dark",
+      "tagline": "A quiet, deliberate survival experience",
+      "description": "A thoughtful, exploration-survival experience that challenges solo players to think for themselves as they explore a frozen, wilderness world in the aftermath of a geomagnetic disaster."
+    },
+    "firewatch": {
+      "title": "Firewatch",
+      "tagline": "A mystery in the Wyoming wilderness",
+      "description": "In the summer of 1989, a man named Henry takes a job as a fire lookout in the Wyoming wilderness. Perched atop a mountain, his only connection to the world is a co-worker named Delilah."
+    },
+    "kingdomtwocrowns": {
+      "title": "Kingdom Two Crowns",
+      "tagline": "Build, defend, and expand your kingdom",
+      "description": "Build and defend your kingdom in this side-scrolling, micro-strategy experience. Recruit loyal subjects, build your defenses, and go forth to expand your kingdom in this beautifully brutal and mysterious kingdom-building game."
+    },
+    "gris": {
+      "title": "GRIS",
+      "tagline": "A hopeful young girl in a world of sorrow",
+      "description": "GRIS is a hopeful young girl lost in her own world, dealing with a painful experience in her life. Her journey through sorrow is illustrated by a stunning, hand-drawn art style."
+    },
+    "robotinstructus": {
+      "title": "Robo Instructus",
+      "tagline": "Program your robot to solve puzzles",
+      "description": "A puzzle game about programming a small robot around obstacles using simple code blocks, uncovering the mystery of an abandoned space station along the way."
+    }
+  }
+}
